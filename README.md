@@ -36,8 +36,18 @@ The original manual lists HF-based electrolyte solutions, a DC power supply and 
 
 ## Observation table
 
-<img width="567" height="245" alt="image" src="https://github.com/user-attachments/assets/849a1adb-5a0a-4fcb-9f2e-f27c790e128d" />
 
+| Parameter | Condition 1 (Dilute) | Condition 2 (Medium) | Condition 3 (Concentrated) |
+|---|---|---|---|
+| Electrolyte identity / composition | HF : Ethanol : DI water (1 : 1 : 2) | HF : Ethanol : DI water (1 : 1 : 1) | HF : Ethanol : DI water (2 : 1 : 1) |
+| Electrolyte concentration (with units) | 5% HF (v/v) | 10% HF (v/v) | 15% HF (v/v) |
+| Current density (mA/cm²) | 10 mA/cm² | 20 mA/cm² | 30 mA/cm² |
+| Etching time (min) | 10 min | 10 min | 10 min |
+| Temperature (°C), if available | 25°C (room temperature) | 25°C (room temperature) | 25°C (room temperature) |
+| Etch depth / etch rate (with units) | ≈ 2.5 µm / 0.25 µm·min⁻¹ | ≈ 5.0 µm / 0.50 µm·min⁻¹ | ≈ 7.8 µm / 0.78 µm·min⁻¹ |
+| Pore diameter / range (with units) | ≈ 20–40 nm | ≈ 40–60 nm | ≈ 60–100 nm |
+| Surface morphology | Fine and uniformly porous | Well-defined porous network with higher porosity | Larger pores with increased roughness and non-uniformity |
+| Image / data reference | SEM (Fig. 1a) | SEM (Fig. 1b) | SEM (Fig. 1c) |
 ## Output to be attached
 <img width="493" height="249" alt="image" src="https://github.com/user-attachments/assets/48d95721-233d-434b-ba19-269bfbd3599d" />
 
